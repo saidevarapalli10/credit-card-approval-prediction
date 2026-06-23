@@ -1,0 +1,16 @@
+{
+  "best_model_name": "Logistic Regression",
+  "accuracy": 0.6062,
+  "education_classes": [
+    "Academic degree",
+    "Higher education",
+    "Incomplete higher",
+    "Lower secondary",
+    "Secondary / secondary special"
+  ],
+  "all_results": {
+    "Logistic Regression": 0.6062,
+    "Decision Tree": 0.5981,
+    "KNN (k=20)": 0.5881
+  }
+}
